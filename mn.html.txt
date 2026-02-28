@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+
+<head>
+<meta charset="utf-8"/>
+<title>mnz</title>
+<h1>MNZ company</h1>
+<p><mark><sup>mohammed najeh alzoubi</sup></mark>
+
+</head>
+
+</html>
